@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.5.28)  26 NOV 2026 17:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.5.28)  29 NOV 2026 17:56
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1323,101 +1323,113 @@ Package pdftex.def Info: ../Frequenza_Vdc/grafici/f1_quadro_vs_vdc_quadro.png  u
 [41]
 
 [42]
+Overfull \hbox (0.94167pt too wide) detected at line 1686
+[][][][][]
+ []
+
+
 
 [43]
+Underfull \hbox (badness 10000) in paragraph at lines 1730--1731
+
+ []
+
+
 
 [44]
-<../Decay/grafici/controfase_dinamica_completa.png, id=741, 794.97pt x 491.436pt>
+
+[45]
+<../Decay/grafici/controfase_dinamica_completa.png, id=752, 794.97pt x 491.436pt>
 File: ../Decay/grafici/controfase_dinamica_completa.png Graphic file (type png)
 <use ../Decay/grafici/controfase_dinamica_completa.png>
-Package pdftex.def Info: ../Decay/grafici/controfase_dinamica_completa.png  used on input line 1728.
+Package pdftex.def Info: ../Decay/grafici/controfase_dinamica_completa.png  used on input line 1771.
 (pdftex.def)             Requested size: 432.48051pt x 267.35864pt.
-<../Decay/grafici/esponenziale_controfase.png, id=742, 758.835pt x 419.166pt>
+<../Decay/grafici/esponenziale_controfase.png, id=753, 758.835pt x 419.166pt>
 File: ../Decay/grafici/esponenziale_controfase.png Graphic file (type png)
 <use ../Decay/grafici/esponenziale_controfase.png>
-Package pdftex.def Info: ../Decay/grafici/esponenziale_controfase.png  used on input line 1735.
+Package pdftex.def Info: ../Decay/grafici/esponenziale_controfase.png  used on input line 1778.
 (pdftex.def)             Requested size: 418.82375pt x 231.3543pt.
 
 
-[45 <../Decay/grafici/controfase_dinamica_completa.png>]
-<../Decay/grafici/simulazione_ode_controfase.png, id=751, 758.835pt x 310.761pt>
+[46 <../Decay/grafici/controfase_dinamica_completa.png>]
+<../Decay/grafici/simulazione_ode_controfase.png, id=762, 758.835pt x 310.761pt>
 File: ../Decay/grafici/simulazione_ode_controfase.png Graphic file (type png)
 <use ../Decay/grafici/simulazione_ode_controfase.png>
-Package pdftex.def Info: ../Decay/grafici/simulazione_ode_controfase.png  used on input line 1757.
+Package pdftex.def Info: ../Decay/grafici/simulazione_ode_controfase.png  used on input line 1801.
 (pdftex.def)             Requested size: 432.48051pt x 177.1119pt.
 
 
-[46 <../Decay/grafici/esponenziale_controfase.png> <../Decay/grafici/simulazione_ode_controfase.png>]
-<../variazione fase/grafici/vpost_vs_fase.png, id=764, 626.5809pt x 366.4089pt>
+[47 <../Decay/grafici/esponenziale_controfase.png> <../Decay/grafici/simulazione_ode_controfase.png>]
+<../variazione fase/grafici/vpost_vs_fase.png, id=775, 626.5809pt x 366.4089pt>
 File: ../variazione fase/grafici/vpost_vs_fase.png Graphic file (type png)
 <use ../variazione fase/grafici/vpost_vs_fase.png>
-Package pdftex.def Info: ../variazione fase/grafici/vpost_vs_fase.png  used on input line 1792.
+Package pdftex.def Info: ../variazione fase/grafici/vpost_vs_fase.png  used on input line 1836.
 (pdftex.def)             Requested size: 355.08984pt x 207.65318pt.
 
 
-[47 <../variazione fase/grafici/vpost_vs_fase.png>]
+[48 <../variazione fase/grafici/vpost_vs_fase.png>]
 
-[48]
-<../Oscillazione parassita/Grafici/transitorio_elettrico_vdc0.png, id=784, 852.3042pt x 541.3023pt>
+[49]
+<../Oscillazione parassita/Grafici/transitorio_elettrico_vdc0.png, id=796, 852.3042pt x 541.3023pt>
 File: ../Oscillazione parassita/Grafici/transitorio_elettrico_vdc0.png Graphic file (type png)
 <use ../Oscillazione parassita/Grafici/transitorio_elettrico_vdc0.png>
-Package pdftex.def Info: ../Oscillazione parassita/Grafici/transitorio_elettrico_vdc0.png  used on input line 1819.
+Package pdftex.def Info: ../Oscillazione parassita/Grafici/transitorio_elettrico_vdc0.png  used on input line 1863.
 (pdftex.def)             Requested size: 446.13727pt x 283.34549pt.
 
 
-[49 <../Oscillazione parassita/Grafici/transitorio_elettrico_vdc0.png>]
+[50 <../Oscillazione parassita/Grafici/transitorio_elettrico_vdc0.png>]
 
-[50]
-<../Oscillazione parassita/Grafici/sovrapposizione_simulazione_reale.png, id=805, 565.8741pt x 388.0899pt>
+[51]
+<../Oscillazione parassita/Grafici/sovrapposizione_simulazione_reale.png, id=816, 565.8741pt x 388.0899pt>
 File: ../Oscillazione parassita/Grafici/sovrapposizione_simulazione_reale.png Graphic file (type png)
 <use ../Oscillazione parassita/Grafici/sovrapposizione_simulazione_reale.png>
-Package pdftex.def Info: ../Oscillazione parassita/Grafici/sovrapposizione_simulazione_reale.png  used on input line 1914.
+Package pdftex.def Info: ../Oscillazione parassita/Grafici/sovrapposizione_simulazione_reale.png  used on input line 1958.
 (pdftex.def)             Requested size: 345.98302pt x 237.29114pt.
-<../Oscillazione parassita/Grafici/circuito_ltspice_schema.png, id=810, 1253.4027pt x 382.0674pt>
+<../Oscillazione parassita/Grafici/circuito_ltspice_schema.png, id=821, 1253.4027pt x 382.0674pt>
 File: ../Oscillazione parassita/Grafici/circuito_ltspice_schema.png Graphic file (type png)
 <use ../Oscillazione parassita/Grafici/circuito_ltspice_schema.png>
-Package pdftex.def Info: ../Oscillazione parassita/Grafici/circuito_ltspice_schema.png  used on input line 1923.
+Package pdftex.def Info: ../Oscillazione parassita/Grafici/circuito_ltspice_schema.png  used on input line 1967.
 (pdftex.def)             Requested size: 450.69417pt x 137.3809pt.
 
 
-[51 <../Oscillazione parassita/Grafici/sovrapposizione_simulazione_reale.png> <../Oscillazione parassita/Grafici/circuito_ltspice_schema.png>]
-<../Oscillazione parassita/Grafici/simulazione_ltspice_confronto.png, id=820, 944.5689pt x 380.8629pt>
+[52 <../Oscillazione parassita/Grafici/sovrapposizione_simulazione_reale.png> <../Oscillazione parassita/Grafici/circuito_ltspice_schema.png>]
+<../Oscillazione parassita/Grafici/simulazione_ltspice_confronto.png, id=831, 944.5689pt x 380.8629pt>
 File: ../Oscillazione parassita/Grafici/simulazione_ltspice_confronto.png Graphic file (type png)
 <use ../Oscillazione parassita/Grafici/simulazione_ltspice_confronto.png>
-Package pdftex.def Info: ../Oscillazione parassita/Grafici/simulazione_ltspice_confronto.png  used on input line 1934.
+Package pdftex.def Info: ../Oscillazione parassita/Grafici/simulazione_ltspice_confronto.png  used on input line 1978.
 (pdftex.def)             Requested size: 446.13727pt x 179.88892pt.
-<../Oscillazione parassita/Grafici/sweep_fase_con_scope.png, id=822, 822.9144pt x 406.8801pt>
+<../Oscillazione parassita/Grafici/sweep_fase_con_scope.png, id=833, 822.9144pt x 406.8801pt>
 File: ../Oscillazione parassita/Grafici/sweep_fase_con_scope.png Graphic file (type png)
 <use ../Oscillazione parassita/Grafici/sweep_fase_con_scope.png>
-Package pdftex.def Info: ../Oscillazione parassita/Grafici/sweep_fase_con_scope.png  used on input line 1942.
+Package pdftex.def Info: ../Oscillazione parassita/Grafici/sweep_fase_con_scope.png  used on input line 1986.
 (pdftex.def)             Requested size: 446.13727pt x 220.58737pt.
 
 
-[52 <../Oscillazione parassita/Grafici/simulazione_ltspice_confronto.png> <../Oscillazione parassita/Grafici/sweep_fase_con_scope.png>]
-
-[53]
+[53 <../Oscillazione parassita/Grafici/simulazione_ltspice_confronto.png> <../Oscillazione parassita/Grafici/sweep_fase_con_scope.png>]
 
 [54]
-<../variazione fase/grafici/deriva_termica_f1_e_A0.png, id=856, 664.884pt x 592.614pt>
+
+[55]
+<../variazione fase/grafici/deriva_termica_f1_e_A0.png, id=868, 664.884pt x 592.614pt>
 File: ../variazione fase/grafici/deriva_termica_f1_e_A0.png Graphic file (type png)
 <use ../variazione fase/grafici/deriva_termica_f1_e_A0.png>
-Package pdftex.def Info: ../variazione fase/grafici/deriva_termica_f1_e_A0.png  used on input line 2005.
+Package pdftex.def Info: ../variazione fase/grafici/deriva_termica_f1_e_A0.png  used on input line 2049.
 (pdftex.def)             Requested size: 418.82375pt x 373.29454pt.
 
 
-[55 <../variazione fase/grafici/deriva_termica_f1_e_A0.png>]
-<../variazione fase/grafici/ampiezza_A0_vs_fase.png, id=868, 635.976pt x 397.485pt>
+[56 <../variazione fase/grafici/deriva_termica_f1_e_A0.png>]
+<../variazione fase/grafici/ampiezza_A0_vs_fase.png, id=879, 635.976pt x 397.485pt>
 File: ../variazione fase/grafici/ampiezza_A0_vs_fase.png Graphic file (type png)
 <use ../variazione fase/grafici/ampiezza_A0_vs_fase.png>
-Package pdftex.def Info: ../variazione fase/grafici/ampiezza_A0_vs_fase.png  used on input line 2025.
+Package pdftex.def Info: ../variazione fase/grafici/ampiezza_A0_vs_fase.png  used on input line 2069.
 (pdftex.def)             Requested size: 382.40338pt x 239.0023pt.
 
 
-[56 <../variazione fase/grafici/ampiezza_A0_vs_fase.png>]
+[57 <../variazione fase/grafici/ampiezza_A0_vs_fase.png>]
 Package microtype Info: Character `029' is missing
 (microtype)             in font `T1/lmr/m/sc/10.95'.
 (microtype)             Ignoring protrusion settings for this character.
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 2030.
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 2074.
  (C:\Users\Phoenix\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -1427,7 +1439,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 
 
-[57] (relazione.aux)
+[58] (relazione.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-04-29>
@@ -1439,17 +1451,17 @@ Package logreq Info: Writing requests to 'relazione.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 58407 strings out of 469923
- 1387294 string characters out of 5468202
- 2401498 words of memory out of 5000000
- 83900 multiletter control sequences out of 15000+600000
- 802879 words of font info for 342 fonts, out of 8000000 for 9000
+ 58401 strings out of 469923
+ 1387021 string characters out of 5468202
+ 2401728 words of memory out of 5000000
+ 83888 multiletter control sequences out of 15000+600000
+ 802886 words of font info for 342 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,14n,87p,1554b,1819s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbsy10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx9.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmcsc10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy6.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/Phoenix/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on relazione.pdf (57 pages, 9080062 bytes).
+Output written on relazione.pdf (58 pages, 9094868 bytes).
 PDF statistics:
- 1070 PDF objects out of 1200 (max. 8388607)
- 323 named destinations out of 1000 (max. 500000)
+ 1085 PDF objects out of 1200 (max. 8388607)
+ 329 named destinations out of 1000 (max. 500000)
  109956 words of extra memory for PDF output out of 128383 (max. 10000000)
 

@@ -1533,7 +1533,7 @@ In confronto con il valore teorico di $\gamma_{\text{teor}} = \SI{4.735e6}{\hert
 \section{Riduzione del tempo di decadimento mediante eccitazione in controfase}
 \label{sec:decay_controfase}
 
-Nella sezione~\ref{sec:ringdown} abbiamo visto che, quando spegniamo la forzante in ingresso ($v_{\text{in}}(t) = 0$), la trave non si ferma istantaneamente ma continua ad oscillare liberamente. In questo capitolo presentiamo una tecnica per ridurre il tempo che impiega per il MEMS per smettere di oscillare, basata sull'applicazione di una tensione sinusoidale in controfase rispetto al moto del risonatore~\cite{wu2021}.
+Nella sezione~\ref{sec:ringdown} abbiamo visto che, quando spegniamo la forzante in ingresso ($v_{\text{in}}(t) = 0$), la trave non si ferma istantaneamente, ma segue un'oscillazione smorzata. In questo capitolo presentiamo una tecnica per ridurre il tempo che impiega il MEMS per ridurre significativamente le sue oscillazioni, basata sull'applicazione di una tensione di eccitazione sinusoidale in controfase rispetto al moto del risonatore~\cite{wu2021}\cite{zhang2025}.
 
 \subsection{Decadimento spontaneo senza controfase}
 \label{subsec:risoluzione_omogenea_decay}
@@ -1567,17 +1567,17 @@ Nel nostro risonatore il fattore di merito è molto elevato ($Q \approx 2800$), 
 \begin{equation}
     \lambda_{1,2} = -\frac{\omega_1}{2Q} \pm j\omega_d, \qquad \text{con} \quad \omega_d = \omega_1 \sqrt{1 - \frac{1}{4Q^2}} \approx \omega_1
 \end{equation}
-Indicando con $\tau = \frac{2Q}{\omega_1}$ la costante di tempo di decadimento (da cui $\frac{\omega_1}{2Q} = \frac{1}{\tau}$, come già visto nell'eq.~\eqref{eq:calcolo_Q_sperimentale}), le radici si scrivono come $\lambda_{1,2} = -\frac{1}{\tau} \pm j\omega_1$ e la soluzione dell'omogenea è:
+Indicando con $\tau = \frac{2Q}{\omega_1}$ la costante di tempo di decadimento (da cui $\frac{\omega_1}{2Q} = \frac{1}{\tau}$, come già visto nell'eq.~\eqref{eq:calcolo_Q_sperimentale}), le radici si scrivono come $\lambda_{1,2} = -\frac{1}{\tau} \pm j\omega_1$ e la soluzione dell'omogenea è nella forma:
 \begin{equation}
     \label{eq:sol_omogenea_generale}
     x_{\text{om}}(t) = e^{-t/\tau} \Big( C_1 \cos(\omega_1 t) + C_2 \sin(\omega_1 t) \Big)
 \end{equation}
-dove le costanti reali $C_1$ e $C_2$ dipendono dalle condizioni iniziali di posizione e velocità. Se prima del ringdown il MEMS è stato messo in oscillazione da un generatore $\propto \sin(\omega_1 t)$ alla frequenza di risonanza, quindi $f_{in}=f_1$, nel ramo RLC serie $L_m$ e $C_m$ si annullano e l'impedenza è puramente resistiva; quindi la corrente $i_m(t) = \eta \, \dot{x}(t)$ e la velocità $\dot{x}(t)$ sono in fase con il generatore e oscillano come $\sin(\omega_1 t)$. Poiché lo spostamento $x(t)$ è l'integrale della velocità (ed è quindi in ritardo di $90^\circ$, cioè oscilla come $-\cos(\omega_1 t)$), abbiamo $C_1 = -X_0$ e $C_2 = 0$, e otteniamo l'equazione dello spostamento durante il ringdown~\cite{wu2021}:
+dove le costanti reali $C_1$ e $C_2$ dipendono dalle condizioni iniziali di posizione e velocità. Se prima del ringdown il MEMS è stato messo in oscillazione da un generatore $\propto \sin(\omega_1 t)$ alla frequenza di risonanza, quindi $f_{in}=f_1$, nel ramo RLC serie $L_m$ e $C_m$ si annullano e l'impedenza è puramente resistiva; quindi la corrente $i_m(t) = \eta \, \dot{x}(t)$ e la velocità $\dot{x}(t)$ sono in fase con il generatore e oscillano come $\sin(\omega_1 t)$. Poiché lo spostamento $x(t)$ è l'integrale della velocità (ed è quindi in ritardo di $90^\circ$, cioè oscilla come $-\cos(\omega_1 t)$), abbiamo $C_1 = -X_0$ e $C_2 = 0$, e otteniamo l'equazione dello spostamento durante il ringdown:
 \begin{equation}
     \label{eq:ringdown_libero_x}
     x_{\text{lib}}(t) = -X_0 \, e^{-t/\tau} \cos(\omega_1 t)
 \end{equation}
-Dall'eq.~\eqref{eq:ringdown_libero_x} possiamo calcolare quanto tempo impiega il MEMS a spegnersi spontaneamente. Se imponiamo che l'ampiezza $X_0 e^{-t/\tau}$ scenda all'$1\%$ del valore iniziale $X_0$:
+Dall'eq.~\eqref{eq:ringdown_libero_x} possiamo calcolare quanto tempo impiega il MEMS a ridurre significativamente l'ampiezza dell'oscillazione. Se imponiamo che l'ampiezza $X_0 e^{-t/\tau}$ scenda all'$1\%$ del valore iniziale $X_0$:
 \begin{equation}
     t_{1\%} = \tau \ln(100) = 4.61 \, \tau
 \end{equation}
@@ -1586,7 +1586,7 @@ Con una costante di tempo $\tau = \SI{2.10}{\milli\second}$, si ha $t_{1\%} = \S
 \subsection{Teoria dell'eccitazione in controfase e modello matematico}
 \label{subsec:teoria_controfase_unificata}
 
-Concentriamoci ora su come ridurre il tempo di spegnimento applicando una forzante $v_{\text{in}}(t)$ alla frequenza di risonanza $f_1$ ma in controfase rispetto al moto della trave.
+Concentriamoci ora su come ridurre il tempo di spegnimento applicando una forzante $v_{\text{in}}(t)$ alla frequenza di risonanza $f_1$, ma in controfase rispetto al moto della trave.
 
 \vspace{0.3cm}
 \noindent Ricaviamo la velocità $\dot{x}(t)$ durante il ringdown derivando l'eq.~\eqref{eq:ringdown_libero_x} rispetto al tempo:
@@ -1615,7 +1615,7 @@ Risolviamo ora l'eq.~\eqref{eq:ode_completa_gradino} per $t \ge 0$, che è un'eq
     \label{eq:somma_om_part}
     x(t) = x_{\text{om}}(t) + x_p(t)
 \end{equation}
-Vogliamo una soluzione particolare nella forma:
+La soluzione particolare deve essere nella forma:
 \begin{equation}
     x_p(t) = A \cos(\omega_1 t) + B \sin(\omega_1 t)
 \end{equation}
@@ -1632,13 +1632,13 @@ Se uguagliamo i coefficienti di $\cos(\omega_1 t)$ e di $\sin(\omega_1 t)$, otte
 \begin{equation}
     \begin{cases}
         \dfrac{\omega_1^2}{Q} B = 0 \implies B = 0 \\[10pt]
-        -\dfrac{\omega_1^2}{Q} A = -\dfrac{\eta V_{\text{AC}}}{m_{\text{eff}}} \implies A = \dfrac{\eta V_{\text{AC}} Q}{m_{\text{eff}} \omega_1^2} = \dfrac{\eta V_{\text{AC}} Q}{k_{\text{eff}}}
+        -\dfrac{\omega_1^2}{Q} A = -\dfrac{\eta V_{\text{AC}}}{m_{\text{eff}}} \implies A = \dfrac{\eta V_{\text{AC}} Q}{m_{\text{eff}} \omega_1^2} = \dfrac{\eta  Q}{k_{\text{eff}}}V_{\text{AC}}
     \end{cases}
 \end{equation}
-Definiamo con $X_\infty$ l'ampiezza di oscillazione a cui il MEMS si stabilizzerebbe a regime ($t \to \infty$) sotto l'azione della forzante $V_{\text{AC}}$:
+Definiamo con $X_\infty$ l'ampiezza di oscillazione a cui il MEMS si stabilizzerebbe a regime ($t \to \infty$) sotto l'azione della forzante:
 \begin{equation}
     \label{eq:def_X_inf}
-    X_\infty = \frac{\eta V_{\text{AC}} Q}{k_{\text{eff}}}
+    X_\infty = \frac{\eta  Q}{k_{\text{eff}}}V_{\text{AC}}
 \end{equation}
 Risulta $A = X_\infty$ e $B = 0$, quindi la soluzione particolare vale:
 \begin{equation}
@@ -1667,18 +1667,31 @@ Separiamo il contributo legato allo stato iniziale $X_0$ da quello legato alla f
 \begin{equation}
     x(t) = \underbrace{-X_0 \, e^{-t/\tau} \cos(\omega_1 t)}_{\text{risposta libera (presente per ogni } t\text{)}} + \underbrace{X_\infty \left(1 - e^{-t/\tau}\right) \cos(\omega_1 t)}_{\text{risposta forzata (presente per } t \ge 0\text{)}}
 \end{equation}
-possiamo unificare i due intervalli $t < 0$ e $t \ge 0$ moltiplicando la parte della risposta forzata per il gradino $u(t)$: otteniamo un'unica equazione valida per tutto l'asse temporale:
+possiamo unificare i due intervalli $t < 0$ e $t \ge 0$ moltiplicando la parte della risposta forzata per il gradino $u_s(t)$: otteniamo un'unica equazione valida per tutto l'asse temporale:
 \begin{equation}
     \label{eq:sol_unificata_x}
-    x(t) = -\Big[ X_0 \, e^{-t/\tau} - X_\infty \left(1 - e^{-t/\tau}\right) u(t) \Big] \cos(\omega_1 t)
+    x(t) = -\Big[ \underbrace{X_0 \, e^{-t/\tau} - X_\infty \left(1 - e^{-t/\tau}\right) u_s(t)}_{A_{\text{exp}}(t) }\Big] \cos(\omega_1 t)
 \end{equation}
-L'espressione completa della tensione d'uscita su tutto l'asse dei tempi è quindi:
+
+\noindent Dove $A_{\text{exp}}(t)$ è la funzione esponenziale che modula la portante sinusoidale.
+
+\noindent L'espressione della velocità è dunque:
+\begin{equation}
+    \label{eq:sol_unificata_u}
+    \begin{gathered}
+        \dot{x}(t) = X_0 \, e^{-t/\tau} \Big[ \frac{1}{\tau}\cos(\omega_1 t) + \omega_1\sin(\omega_1 t) \Big] - X_\infty \, u_s(t) \Big[ \omega_1 \left( 1-e^{-t/\tau} \right) \sin(\omega_1 t) - \frac{1}{\tau}e^{-t/\tau}\cos(\omega_1 t) \Big]\\
+        \frac{1}{\tau} = \frac{\omega_1}{2Q} \ll \omega_1 \\
+        \implies \dot{x}(t) \approx \omega_1 \Big[ X_0 \, e^{-t/\tau} -X_\infty \left( 1- e^{-t/\tau} \right) u_s(t) \Big] \sin(\omega_1 t) = \omega_1 A_{\text{exp}}(t) \sin(\omega_1 t)
+    \end{gathered}
+\end{equation}
+
+\noindent Si ipotizza di aver compensato l'effetto della capacità parassita tramite il circuito esposto nella sezione \ref{sec:compensazione_hardware}. Con questa ipotesi si può approssimare l'espressione completa della tensione d'uscita su tutto l'asse dei tempi al solo effetto dovuto al MEMS:
 \begin{equation}
     \label{eq:vout_unificata_completa}
-    v_{\text{out}}(t) = \underbrace{\Big[ X_0 \, e^{-t/\tau} - X_\infty \left(1 - e^{-t/\tau}\right) u(t) \Big]}_{A_{\text{exp}}(t)} \sin(\omega_1 t)
+    v_{\text{out}}(t) = R_{trans} i_m(t) \approx R_{trans} \eta \dot{x} \approx R_{trans} \eta \omega_1 A_{\text{exp}}(t) \sin(\omega_1 t)
 \end{equation}
-dove $A_{\text{exp}}(t)$ è la funzione esponenziale che modula la portante sinusoidale.
-\newpage
+
+\vspace{0.3cm}
 
 \noindent Vediamo ora come l'eq~\eqref{eq:vout_unificata_completa} spiega contemporaneamente tutte e tre le regioni temporali mostrate nei grafici sperimentali di fig.~\ref{fig:controfase_dinamica_completa} e fig.~\ref{fig:esponenziale_controfase}:
 \begin{enumerate}
@@ -1689,28 +1702,58 @@ dove $A_{\text{exp}}(t)$ è la funzione esponenziale che modula la portante sinu
     \end{equation}
     Il segnale di uscita $v_{\text{out}}(t)$ ci mostra quindi il normale decadimento esponenziale libero con costante di tempo $\tau$, partendo da un'ampiezza più alta per $t < 0$ (dove $-t/\tau > 0$) e scendendo fino al valore $X_0$ a $t = 0$.
 
-    \item \textbf{Seconda fase ($0 \le t \le t^*$, regione azzurra in fig.~\ref{fig:controfase_dinamica_completa}), attiviamo la controfase e il mems frena fino a fermarsi} \\
-    All'istante $t = 0$ attiviamo la controfase ($u(t) = 1$). Otteniamo:
+    \item \textbf{Seconda fase ($0 \le t \le t^*$, regione azzurra in fig.~\ref{fig:controfase_dinamica_completa}), attiviamo la controfase e l'ampiezza dell'oscillazione si riduce fino all'inversione di fase} \\
+    All'istante $t = 0$ attiviamo la controfase ($u_s(t) = 1$). Otteniamo:
     \begin{equation}
         \label{eq:A_exp_t_pos}
         A_{\text{exp}}(t) = \left(X_0 + X_\infty\right) e^{-t/\tau} - X_\infty \qquad (t \ge 0)
     \end{equation}
-    L'esponenziale non sta più decadendo da $+X_0$ verso lo $0$, come accadeva per la ringdown senza controfase, ma sta scendendo da $+X_0$ verso $-X_\infty$, con una derivata iniziale pari a
+    L'esponenziale non sta più decadendo da $+X_0$ verso lo $0$, come accadeva per la ringdown senza controfase, ma sta scendendo da $+X_0$ verso $-X_\infty$, con una derivata iniziale dell'esponenziale pari a
     \begin{equation}
-        \left.\frac{d A_{\text{exp}}}{dt}\right|_{t=0} = -\frac{X_0 + X_\infty}{\tau} = -\frac{X_0}{\tau}\left(1 + \frac{X_\infty}{X_0}\right)
+        \left.\frac{d A_{\text{exp}}}{dt}\right|_{t=0} =  -\frac{X_0}{\tau}
     \end{equation}
-    ovvero $\left(1 + \frac{X_\infty}{X_0}\right)$ volte più veloce della pendenza $-\frac{X_0}{\tau}$ del ringdown senza controfase. Calcoliamo l'istante $t = t^*$ in cui l'uscita interseca lo 0, ponendo $A_{\text{exp}}(t^*) = 0$. Otteniamo che:
+    di fatto dunque, la velocità del transitorio rimane la medesima, quello che cambia è che in questo caso si ha un punto in cui la funzione modulante $A_{\text{exp}(t)} = 0$; calcoliamo dunque l'istante $t = t^*$ in cui l'uscita interseca lo 0. Otteniamo che:
     \begin{equation}
         \label{eq:t_star_formula}
         t^* = \tau \ln\left(1 + \frac{X_0}{X_\infty}\right)
     \end{equation}
 
-    \item \textbf{Terza fase ($t > t^*$, regione arancione in fig.~\ref{fig:controfase_dinamica_completa}), ricrescita fino a regime} \\
-    Se dopo l'istante $t = t^*$ il generatore in controfase non viene spento ma resta attivo ($u(t) = 1$), il sistema continua a seguire sempre l'eq~\eqref{eq:A_exp_t_pos}. Ma $A_{\text{exp}}(t)$ diventa negativo, quindi l'uscita:
+    \noindent Se si interrompesse la forzante all'istante $t = t^*$ si avrebbe un decadimento in cui le nuove condizioni iniziali sarebbero:
+
     \begin{equation}
-        v_{\text{out}}(t) = -|A_{\text{exp}}(t)| \sin(\omega_1 t) = |A_{\text{exp}}(t)| \sin(\omega_1 t + \pi)
+        \begin{aligned}
+            x(t^*) &= 0\\
+            \dot{x}(t^*) &= \frac{X_0+X_\infty}{\tau} \, e^{-t^*/\tau} \cos(\omega_1 t^*) = \frac{X_\infty }{\tau} \cos\left( \omega_1 \tau \ln\left(1 + \frac{X_0}{X_\infty}\right) \right)
+        \end{aligned}
     \end{equation}
-    L'uscita ha un'inversione di fase di $180^\circ$ e riscresce esponenzialmente fino a raggiungere $X_\infty$.
+
+    \noindent Questo permetterebbe, scegliendo opportunamente l'ampiezza della forzante e dunque $X_\infty$, di portare le vibrazioni a circa l'1\% dell'ampiezza iniziale in un tempo inferiore a $t_{1\%.}$.\\
+
+    \noindent Risulta importante notare che la scelta di $t_*$ per fermare l'impulso in controfase non è necessariamente la scelta ottimale per ridurre al minimo l'ampiezza residua delle vibrazioni; risulta però comoda per fare una prima approssimazione del tempo di interruzione dell'impulso e per notare che il tempo di crossing dello 0 si riduce andando ad aumentare $X_\infty$. Si può fare una scelta migliore per l'istante di interruzione dell'impulso andando ad analizzare l'energia cinetica e potenziale elastica associata al sistema:
+
+    \begin{equation}
+        E_{tot} = E_k + U_e = 
+        \frac{1}{2}m \, \dot{x}^2 + \frac{1}{2}k \, x^2 \propto
+         \dot{x}^2 + \omega_1 \, x^2
+    \end{equation}
+    Si può ora ricavare da questa funzione $t_{min}$, ossia l'istante in qui l'energia complessiva del sistema è minima per ottimizzare l'istante di interruzione dell'eccitazione in controfase. Si aggiunge anche che un matching di fase non perfetto tra ringdown ed eccitazione, oppure una frequenza di eccitazione non uguale a quella di oscillazione libera può portare all'aumento di questo minimo.
+
+
+
+
+    \item \textbf{Terza fase ($t > t^*$, regione arancione in fig.~\ref{fig:controfase_dinamica_completa}), inversione di fase} \\
+    Se dopo l'istante $t^*$ il generatore in controfase non viene spento, ma resta attivo ($u(t) = 1$), il sistema continua a seguire sempre l'eq~\eqref{eq:A_exp_t_pos}. Ma $A_{\text{exp}}(t)$ diventa negativo, quindi l'uscita:
+    \begin{equation}
+        \label{eq:vout_controfase}
+        v_{\text{out}}(t) \approx - R_{trans} \eta \omega_1 |A_{\text{exp}}(t)| \sin(\omega_1 t) = R_{trans} \eta \omega_1 |A_{\text{exp}}(t)| \sin(\omega_1 t + \pi)
+    \end{equation}
+    L'uscita ha un'inversione di fase di $180^\circ$ e si avvicina esponenzialmente a $X_\infty$.
+    Risulta importante notare che l'eq.~\eqref{eq:vout_controfase} è solo una approssimazione, di fatto l'ampiezza delle oscillazioni della velocità, dunque di $v_{\text{out}}$, non arriva mai a 0 come succede per la posizione; in particolare l'ampiezza dell'oscillazione di $v_{\text{out}}$ all'istante $t^*$ sarà data da:
+    
+    \begin{equation}
+        |V_{\text{out}}| =  R_{trans} \eta \omega_1 \frac{X_\infty}{\tau}
+    \end{equation}
+
 \end{enumerate}
 
 \newpage
@@ -1721,12 +1764,12 @@ dove $A_{\text{exp}}(t)$ è la funzione esponenziale che modula la portante sinu
 Per verificare sperimentalmente il modello ricavato, abbiamo polarizzato il MEMS a $V_{\text{DC}} = \SI{5}{\volt}$, abbiamo portato la trave in oscillazione alla frequenza di risonanza $f_1$, abbiamo interrotto l'eccitazione iniziale lasciando iniziare il ringdown, e all'istante $t = 0$, abbiamo attivato l'alimentazione in controfase.
 
 \vspace{0.3cm}
-\noindent In fig.~\ref{fig:controfase_dinamica_completa} è mostrato nel il segnale $v_{\text{in}}(t)$ (nullo per $t < 0$ e attivo per $t \ge 0$), e nel pannello inferiore sono riportati il segnale di uscita del MEMS $v_{\text{out}}(t)$ (in grigio) e il suo inviluppo $|A_{\text{exp}}(t)|$ (in blu). In fig.~\ref{fig:esponenziale_controfase} lo stesso segnale di uscita $v_{\text{out}}(t)$ è sovrapposto a $A_{\text{exp}}(t) = (X_0 + X_\infty)e^{-t/\tau} - X_\infty$ (in rosso), mettendo in evidenza l'esponenziale che attraversa lo zero in $t^*$ e prosegue verso $-X_\infty$.
+\noindent In fig.~\ref{fig:controfase_dinamica_completa} è mostrato nel il segnale $v_{\text{in}}(t)$ (nullo per $t < 0$ e attivo per $t \ge 0$), e nel pannello inferiore sono riportati il segnale di uscita del MEMS $v_{\text{out}}(t)$ (in grigio) e il suo inviluppo (in blu). In fig.~\ref{fig:esponenziale_controfase} lo stesso segnale di uscita $v_{\text{out}}(t)$ è sovrapposto ad un fit $A_{\text{exp}}(t) = (X_0 + X_\infty)e^{-t/\tau} - X_\infty$ (in rosso), mettendo in evidenza l'esponenziale che attraversa lo zero in $t^*$ e prosegue fino all'esaurimento del transitorio.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\textwidth]{../Decay/grafici/controfase_dinamica_completa.png}
-\caption{Dinamica temporale completa della prova in controfase: alimentazione $v_{\text{in}}(t)$ (in alto) e uscita $v_{\text{out}}(t)$ con inviluppo $|A_{\text{exp}}(t)|$ (in basso).}
+\caption{Dinamica temporale completa della prova in controfase: alimentazione $v_{\text{in}}(t)$ (in alto) e uscita $v_{\text{out}}(t)$ con inviluppo $\propto |A_{\text{exp}}(t)|$ (in basso).}
 \label{fig:controfase_dinamica_completa}
 \end{figure}
 
@@ -1743,14 +1786,15 @@ Per verificare sperimentalmente il modello ricavato, abbiamo polarizzato il MEMS
 \begin{equation}
     X_0 = \SI{14.21}{\milli\volt} \qquad X_\infty = \SI{28.31}{\milli\volt} \qquad \tau = \SI{2.103}{\milli\second}
 \end{equation}
-Se sostituiamo i valori ottenuti di $X_0$, $X_\infty$ e $\tau$ nell'eq.~\eqref{eq:t_star_formula}, possiamo calcolare il tempo di spegnimento teorico:
+Se sostituiamo i valori ottenuti di $X_0$, $X_\infty$ e $\tau$ nell'eq.~\eqref{eq:t_star_formula}, possiamo calcolare il tempo di crossing teorico:
 \begin{equation}
     t_{\text{teor}}^* = \tau \ln\left(1 + \frac{X_0}{X_\infty}\right) = \mathbf{\SI{0.855}{\milli\second}}
 \end{equation}
-Invece, il tempo di spegnimento misurato direttamente sulla traccia dell'oscilloscopio è $t_{\text{sper}}^* = \mathbf{\SI{0.853}{\milli\second}}$.
+Invece, il tempo di crossing misurato dal fit esponenziale è $t_{\text{sper}}^* = \mathbf{\SI{0.853}{\milli\second}}$.
+Come si può notare dalla fig.~\ref{fig:simulazione_ode_controfase} l'ampiezza dell'oscillazione di $v_{\text{out}}$ non raggiunge effetivamente 0 come ci si aspettava. 
 
 \vspace{0.3cm}
-\noindent In fig.~\ref{fig:simulazione_ode_controfase} è riportato il confronto tra tre andamenti: in grigio il ringdown senza controfase, in blu l'andamento con controfase sempre attiva, e in verde l'andamento che si ottiene interrompendo la controfase all'istante di spegnimento $t^* = \SI{0.85}{\milli\second}$: il MEMS si ferma a zero senza ripartire~\cite{wu2021}.
+\noindent In fig.~\ref{fig:simulazione_ode_controfase} è riportato il confronto tra tre andamenti: in grigio il ringdown senza controfase, in blu l'andamento con controfase sempre attiva, e in verde l'andamento che si ottiene interrompendo la controfase all'istante di crossing $t^* = \SI{0.85}{\milli\second}$: il MEMS arriva ad uno stato di vibrazione ridotta.
 
 \begin{figure}[htbp]
 \centering
