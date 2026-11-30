@@ -340,9 +340,9 @@ def main():
         ax2.plot(t_dense * 1e3, f_th, color=col, linewidth=2.2, zorder=4,
                  label=f"$V_{{\\mathrm{{ACpp}}}} = {vin}\\ \\mathrm{{mV}}$")
                      
-    ax2.set_title(r"Frequenza di risonanza $f_1'$ nel tempo", pad=12)
+    ax2.set_title(r"Frequenza di oscillazione libera $f_1'$ nel tempo", pad=12)
     ax2.set_xlabel('Tempo dal taglio del gate [ms]')
-    ax2.set_ylabel(r"Frequenza di risonanza $f_1'$ [Hz]")
+    ax2.set_ylabel(r"Frequenza di oscillazione libera $f_1'$ [Hz]")
     ax2.set_xlim(0.33, 3.82)
     ax2.set_ylim(417668, 417818)
     ax2.grid(True, linestyle=':', alpha=0.55, color='#c0c0c0')

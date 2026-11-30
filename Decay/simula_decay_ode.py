@@ -175,7 +175,7 @@ def plot_simulation_results(sim):
     fig, ax1 = plt.subplots(figsize=(10.5, 4.3), dpi=300)
 
     ax1.plot(t_ms, v_gray, color='#868e96', alpha=0.50, linewidth=0.6,
-             label='Decadimento naturale')
+             label='Decadimento spontaneo')
     ax1.plot(t_ms, v_blue, color='#1971c2', alpha=0.68, linewidth=0.7,
              label='Controfase continua (non interrotta)')
     ax1.plot(t_ms, v_green, color='#2b8a3e', alpha=0.92, linewidth=0.9,
@@ -187,7 +187,7 @@ def plot_simulation_results(sim):
     ax1.set_ylim(-32, 32)
     ax1.set_xlabel('Tempo [ms]')
     ax1.set_ylabel('Tensione di uscita [mV]')
-    ax1.set_title('Confronto tra decadimento naturale, controfase continua e controfase interrotta a $t^*$')
+    ax1.set_title('Confronto tra decadimento spontaneo, controfase continua e controfase interrotta a $t^*$')
     ax1.grid(True)
     ax1.legend(loc='upper right', frameon=True, facecolor='white', framealpha=0.92, edgecolor='#ced4da')
 

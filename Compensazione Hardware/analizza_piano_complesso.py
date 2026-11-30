@@ -297,7 +297,7 @@ ax1.plot(np.real(T_max_u), np.imag(T_max_u), '^', color='#2b8a3e', markersize=7.
 ax1.plot(np.real(T_min_u), np.imag(T_min_u), 'v', color='#e03131', markersize=7.5, zorder=6,
          label=r'Min $|T|$ (antirisonanza, $21.19$ dB)')
 ax1.plot(np.real(T_f0_u), np.imag(T_f0_u), 'D', color='#e8590c', markersize=6.5, zorder=6,
-         label=r'Risonanza meccanica $f_1$')
+         label=r'Risonanza serie RLC $f_1$')
 
 ax1.set_xlabel(r'Parte reale $\mathrm{Re}\{T(j\omega)\}$')
 ax1.set_ylabel(r'Parte immaginaria $\mathrm{Im}\{T(j\omega)\}$')

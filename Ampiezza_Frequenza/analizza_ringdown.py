@@ -548,22 +548,22 @@ def main():
     print(f"Grafico 6 salvato: {g6_path}")
     
     # ---------------------------------------------------------
-    # GRAFICO 7: Frequenza di Oscillazione durante il Ringdown vs Frequenza di Ingresso
+    # GRAFICO 7: Frequenza di Oscillazione Libera durante il Ringdown vs Frequenza di Ingresso
     # ---------------------------------------------------------
     fig, ax = plt.subplots(figsize=(8.8, 5.5), dpi=300)
-    ax.plot(freqs / 1e3, f_hilbert_vals, 'o', color='#1971c2', markersize=6.5, label='Hilbert + Fit della fase')
+    ax.plot(freqs / 1e3, f_hilbert_vals, 'o', color='#1971c2', markersize=6.5, label='Metodo della fase istantanea')
     ax.plot(freqs / 1e3, f_fft_vals, 's', color='#e8590c', markersize=5.5, alpha=0.85, label='Metodo FFT con zero padding 64x')
     
     # Linea della media sperimentale (senza incertezza esplicita e senza banda di confidenza)
     ax.axhline(f_mean, color='#d62728', linestyle='--', linewidth=1.8,
-               label=rf'Media sperimentale ($f_1 = {int(round(f_mean))}$ Hz)')
+               label=rf'Media sperimentale ($f_d = {int(round(f_mean))}$ Hz)')
     
     ax.set_ylim(417825, 417875)
     ax.set_yticks(np.arange(417830, 417871, 10))
     ax.ticklabel_format(useOffset=False, style='plain')
     ax.set_xlabel(r"Frequenza di eccitazione in ingresso $f_{in}$ [kHz]")
-    ax.set_ylabel(r"Frequenza di oscillazione $f_1$ [Hz]")
-    ax.set_title("Frequenza di oscillazione durante il ringdown rispetto alla frequenza di ingresso", pad=9)
+    ax.set_ylabel(r"Frequenza di oscillazione libera $f_d$ [Hz]")
+    ax.set_title("Frequenza di oscillazione libera durante il ringdown rispetto alla frequenza di ingresso", pad=9)
     ax.grid(True)
     ax.legend(loc='lower right', frameon=True, facecolor='white', framealpha=0.92, edgecolor='#ced4da')
     plt.tight_layout()

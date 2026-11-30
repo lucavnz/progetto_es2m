@@ -341,7 +341,7 @@ def run_analysis():
 
     # Modello teorico
     ax1.plot(v2_dense, f2_th_dense / 1e10, '--', color='#2b2d42', linewidth=1.7, alpha=0.85,
-             label=rf'Modello teorico Frangi ($\gamma = {alpha_th/1e6:.3f}\times 10^6\ \mathrm{{Hz^2/V^2}}$)', zorder=2)
+             label=rf'Modello teorico Gobat et al. ($\gamma = {alpha_th/1e6:.3f}\times 10^6\ \mathrm{{Hz^2/V^2}}$)', zorder=2)
 
     ax1.set_xlabel(r'$V_{\mathrm{DC}}^2\ [\mathrm{V}^2]$', labelpad=6)
     ax1.set_ylabel(r'$f_1^2\ [\times 10^{10}\ \mathrm{Hz}^2]$', labelpad=6)

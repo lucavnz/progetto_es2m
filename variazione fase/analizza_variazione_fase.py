@@ -381,13 +381,13 @@ def main():
     # =========================================================
     fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(9.2, 8.2), dpi=300, sharex=True)
 
-    # Pannello superiore: frequenza di oscillazione f1 misurata durante il ringdown
+    # Pannello superiore: frequenza di oscillazione libera fd misurata durante il ringdown
     ax1.plot(phases, f1_hz / 1e3, 'o', color='#2b8a3e', markersize=4.5, alpha=0.8,
-             label=r'Frequenza di oscillazione del ringdown $f_1$')
+             label=r'Frequenza di oscillazione libera $f_d$')
 
     ax1.ticklabel_format(useOffset=False, style='plain')
-    ax1.set_ylabel(r'Frequenza di oscillazione $f_1$ [kHz]')
-    ax1.set_title(r'Frequenza di oscillazione $f_1$ e $A_0$ vs $\phi$', pad=9)
+    ax1.set_ylabel(r'Frequenza di oscillazione libera $f_d$ [kHz]')
+    ax1.set_title(r'Frequenza di oscillazione libera $f_d$ e $A_0$ vs $\phi$', pad=9)
     ax1.grid(True)
     ax1.legend(loc='lower right', frameon=True, facecolor='white', framealpha=0.93, edgecolor='#ced4da')
 
