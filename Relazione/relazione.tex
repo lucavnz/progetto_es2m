@@ -69,19 +69,27 @@ mincrossrefs=1
 \section{Introduzione}
 \label{sec:introduzione}
 
-In questa relazione abbiamo fatto l'analisi e la caratterizzazione sperimentale di un risonatore MEMS formato da due travi parallele a doppio incastro con una lieve curvatura ad arco, sospese sopra il substrato di silicio e collegate al centro da un elemento rigido verticale, con degli elettrodi fissi posti molto vicini ai suoi lati. Mantenendo la trave a una tensione continua $V_{\text{DC}}$ e applicando una tensione sinusoidale d'ingresso $v_{\text{in}}(t)$ su un primo elettrodo, nasce una forza elettrostatica che attrae la trave e la mette in oscillazione. Mentre la trave oscilla, varia nel tempo la sua distanza rispetto a un secondo elettrodo posto sul lato opposto, e questa variazione di capacità genera una corrente proporzionale alla velocità della trave, che viene poi trasformata in una tensione $v_{\text{out}}(t)$ da un circuito di condizionamento.
+In questa relazione abbiamo fatto l'analisi e la caratterizzazione sperimentale di un risonatore MEMS formato da due travi parallele a doppio incastro collegate tra loro al centro, con una lieve curvatura ad arco. Ci sono degli elettrodi fissi posti ai lati. Nelle nostre misure le due travi si muovono insieme, quindi per semplicità possiamo considerarle come un'unica trave. Mantenendo la trave a una tensione continua $V_{\text{DC}}$ e applicando una tensione sinusoidale di ingresso $v_{\text{in}}(t)$ su un primo elettrodo, nasce una forza elettrostatica che la attrae e la mette in oscillazione. Mentre la trave oscilla, varia nel tempo la sua distanza rispetto a un secondo elettrodo posto sul lato opposto, e questa variazione di capacità genera una corrente proporzionale alla velocità della trave, che viene poi trasformata in una tensione $v_{\text{out}}(t)$ da un circuito di condizionamento.
 
 \vspace{0.3cm}
-\noindent La trave ha dei modi di vibrazioni naturali. Quando applichiamo in ingresso una sinusoide di piccola ampiezza con frequenza vicina alla sua frequenza di risonanza fondamentale ($f_1 \approx \SI{418}{\kilo\hertz}$), il legame tra la tensione d'ingresso e la corrente generata dal movimento della trave è identico a quello di un circuito elettrico serie $R_m$-$L_m$-$C_m$. Però oltre alla corrente dovuta al moto meccanico passa anche una corrente parassita attraverso l'accoppiamento capacitivo diretto tra l'elettrodo di ingresso e quello di uscita, modellato dalla capacità parassita $C_p$, in parallelo al ramo $R_m$-$L_m$-$C_m$.
+\noindent La trave ha diversi modi di vibrazione, ciascuno con una propria frequenza di risonanza. Quando applichiamo in ingresso una sinusoide $v_{\text{in}}(t)$ con frequenza vicina a quella del primo modo ($\approx \SI{418}{\kilo\hertz}$), dal punto di vista elettrico la trave si comporta come un circuito serie RLC. Nel dispositivo reale, però, tra l'elettrodo di ingresso e quello di uscita c'è anche un accoppiamento capacitivo indesiderato, che modelliamo con una capacità parassita $C_p$ in parallelo al ramo RLC. In uscita, quindi, alla corrente dovuta al movimento della trave si somma anche quella che passa in $C_p$.
 
 \vspace{0.3cm}
-\noindent Nella prima parte della relazione abbiamo caratterizzato il dispositivo mantenendo piccola l'ampiezza del segnale d'ingresso (regime lineare): abbiamo messo in oscillazione la trave e poi spento la sinusoide d'ingresso, osservando sull'oscilloscopio come le vibrazioni si smorzano da sole (oscillazione libera, che chiamiamo ringdown). Dal segnale di uscita siamo risaliti alla frequenza di oscillazione e al tempo di smorzamento. Abbiamo poi caratterizzato la risposta in frequenza del risonatore: la sinusoide d'ingresso resta sempre accesa mentre ne variamo la frequenza. In questo caso la corrente che passa in $C_p$ è molto più grande di quella del ramo RLC e copre la risonanza del MEMS. Per isolare la risposta della sola trave e ricavare $R_m$, $L_m$ e $C_m$, abbiamo prima sottratto l'effetto di $C_p$ via software dai dati acquisiti e poi abbiamo costruito in laboratorio un circuito di compensazione hardware che inverte di $180^\circ$ il segnale d'ingresso e inietta all'entrata dell'amplificatore una corrente uguale e contraria a quella parassita.
+
+\noindent Nella prima parte della relazione abbiamo caratterizzato il dispositivo mantenendo piccola l'ampiezza del segnale di ingresso (regime lineare). Abbiamo messo in oscillazione la trave e poi spento la sinusoide di ingresso, osservando sull'oscilloscopio come le vibrazioni si smorzano da sole (oscillazione libera, che chiamiamo ringdown).
 
 \vspace{0.3cm}
-\noindent Nella seconda parte abbiamo visto cosa succede quando alziamo l'ampiezza della sinusoide d'ingresso (regime non lineare): la frequenza di risonanza si sposta al crescere dell'ampiezza e, siccome per via della forma ad arco la trave possiede anche un secondo modo di vibrazione a frequenza circa doppia ($\approx 2 f_1$), parte dell'energia passa a questo secondo modo facendo comparire in uscita una componente a frequenza doppia (risonanza interna 1:2). Abbiamo poi variato la tensione continua $V_{\text{DC}}$ sulla trave, verificando come la forza elettrostatica riduca la rigidezza della struttura facendo scendere la frequenza di risonanza.
+
+\noindent Abbiamo poi caratterizzato la risposta in frequenza del risonatore. In questo caso la corrente che scorre in $C_p$ domina su quella del ramo RLC e maschera la risonanza del MEMS. Per isolare la risposta del solo ramo RLC, abbiamo sottratto l'effetto di $C_p$ via software dai dati acquisiti. In seguito, abbiamo anche costruito in laboratorio un circuito di compensazione che inverte di $180^\circ$ il segnale di ingresso e inietta una corrente uguale e contraria a quella parassita.
 
 \vspace{0.3cm}
-\noindent Abbiamo poi provato in laboratorio una tecnica per frenare la trave più velocemente durante il ringdown, applicando in ingresso una sinusoide sfasata di $180^\circ$ (in controfase) che spinge la trave in verso opposto al suo moto. Infine, abbiamo analizzato il disturbo elettrico oscillante che compare sull'uscita nell'istante in cui blocchiamo la sinusoide d'ingresso per avviare il ringdown.
+\noindent Abbiamo visto cosa succede quando alziamo l'ampiezza della sinusoide di ingresso (regime non lineare). La frequenza di risonanza si sposta al crescere dell'ampiezza, e siccome per via della forma ad arco la trave possiede anche un secondo modo di vibrazione a frequenza circa doppia, parte dell'energia passa a questo secondo modo facendo comparire in uscita una componente proprio a questa frequenza doppia (risonanza interna 1:2). Abbiamo poi variato la tensione continua $V_{\text{DC}}$ sulla trave, verificando come la forza elettrostatica riduca la rigidezza della struttura facendo scendere la frequenza di risonanza.
+
+\vspace{0.3cm}
+\noindent Abbiamo provato in laboratorio una tecnica per frenare la trave più velocemente durante il ringdown, quindi per ridurre il tempo che impiega la trave a smorzarsi. Abbiamo applicato in ingresso una sinusoide sfasata di $180^\circ$ (in controfase) che spinge la trave in verso opposto al suo moto. 
+
+\vspace{0.3cm}
+\noindent Infine, abbiamo analizzato il disturbo elettrico oscillante che compare sull'uscita nell'istante in cui blocchiamo la sinusoide di ingresso per avviare il ringdown.
 
 \newpage
 
@@ -350,7 +358,7 @@ dove la differenza di potenziale $V(t)$ applicata tra la trave a potenziale $V_{
         \label{eq:softening}
         \omega_1(V_{\text{DC}}) \approx \sqrt{\omega_{01}^2 - \varepsilon_0 c_{1,DD}^{(1)} V_{\text{DC}}^2}
     \end{equation}
-    \item $F_{\text{drive}}(t)$ è la forza che trasforma la tensione sinusoidale d'ingresso $v_{\text{in}}(t)$ in una spinta meccanica, governata dal fattore di trasduzione elettromeccanica $\eta$:
+    \item $F_{\text{drive}}(t)$ è la forza che trasforma la tensione sinusoidale di ingresso $v_{\text{in}}(t)$ in una spinta meccanica, governata dal fattore di trasduzione elettromeccanica $\eta$:
     \begin{equation}
         \label{eq:eta_def}
         \eta = V_{\text{DC}} \left| \frac{\partial C_d}{\partial x} \right|_{0}
@@ -445,7 +453,7 @@ Dividendo entrambi i membri per il fattore di accoppiamento $\eta$, otteniamo:
     \underbrace{\left(\frac{m_{\text{eff}}}{\eta^2}\right)}_{L_m} \frac{di_m(t)}{dt} + \underbrace{\left(\frac{b_{\text{eff}}}{\eta^2}\right)}_{R_m} i_m(t) + \underbrace{\left(\frac{k_{\text{eff}}}{\eta^2}\right)}_{\frac{1}{C_m}} \int i_m(t) \, dt = v_{\text{in}}(t)
 \end{equation}
 
-\noindent Dall'equazione~\eqref{eq:rlc_fondamentale} vediamo che il legame tra la tensione d'ingresso $v_{\text{in}}(t)$ e la corrente motrice $i_m(t)$ è identico a quello di un circuito serie $R_m$-$L_m$-$C_m$, che costituisce quindi il modello elettrico equivalente. Confrontando la~\eqref{eq:rlc_fondamentale} con i risultati del modello di \textcite{gobat2023}, possiamo ricavare i valori dei parametri elettrici equivalenti RLC:
+\noindent Dall'equazione~\eqref{eq:rlc_fondamentale} vediamo che il legame tra la tensione di ingresso $v_{\text{in}}(t)$ e la corrente motrice $i_m(t)$ è identico a quello di un circuito serie $R_m$-$L_m$-$C_m$, che costituisce quindi il modello elettrico equivalente. Confrontando la~\eqref{eq:rlc_fondamentale} con i risultati del modello di \textcite{gobat2023}, possiamo ricavare i valori dei parametri elettrici equivalenti RLC:
 
 \begin{equation}
     L_m = \frac{1}{4\left(\varepsilon_0 c_{0,DA}^{(1)} V_{\text{DC}}\right)^2}, \qquad
@@ -909,7 +917,7 @@ In questo capitolo, presentiamo un circuito per la compensazione della capacità
 \end{figure}
 
 
-\noindent Affinché la corrente $i_{\text{comp}}(t)$ che scorre in $C_c \parallel R_c$ sia esattamente in opposizione di fase rispetto alla corrente parassita $i_p(t)$ che scorre in $C_p \parallel R_p$, dobbiamo garantire lo sfasamento di $180^\circ$ tra la tensione d'ingresso $v_{\text{in}}(t)$ (ai capi di $C_p \parallel R_p$) e la tensione in uscita dal secondo amplificatore operazionale $v_{U2}(t)$ (ai capi di $C_c \parallel R_c$). Dato che nella realtà sia il primo operazionale $U_1$ sia il secondo $U_2$ introducono uno sfasamento alla frequenza di eccitazione in ingresso $f_1$, dobbiamo usare una rete sfasatrice regolabile che compensi il ritardo complessivo dei due operazionali fino a portare $v_{U2}(t)$ in esatta controfase rispetto a $v_{\text{in}}(t)$.
+\noindent Affinché la corrente $i_{\text{comp}}(t)$ che scorre in $C_c \parallel R_c$ sia esattamente in opposizione di fase rispetto alla corrente parassita $i_p(t)$ che scorre in $C_p \parallel R_p$, dobbiamo garantire lo sfasamento di $180^\circ$ tra la tensione di ingresso $v_{\text{in}}(t)$ (ai capi di $C_p \parallel R_p$) e la tensione in uscita dal secondo amplificatore operazionale $v_{U2}(t)$ (ai capi di $C_c \parallel R_c$). Dato che nella realtà sia il primo operazionale $U_1$ sia il secondo $U_2$ introducono uno sfasamento alla frequenza di eccitazione in ingresso $f_1$, dobbiamo usare una rete sfasatrice regolabile che compensi il ritardo complessivo dei due operazionali fino a portare $v_{U2}(t)$ in esatta controfase rispetto a $v_{\text{in}}(t)$.
 
 \vspace{0.3cm}
 
@@ -917,7 +925,7 @@ In questo capitolo, presentiamo un circuito per la compensazione della capacità
 
 \noindent Il primo stadio, basato sull'amplificatore operazionale $U_1$, presenta:
 \begin{itemize}
-    \item Un ramo serie d'ingresso formato dal condensatore $C_\phi$, dalla resistenza fissa $R_{\phi 1}$ e dal trimmer $R_{P\phi 1}$ (chiamiamo $R_{\text{in}} = R_{\phi 1} + R_{P\phi 1}$, che ci servirà tra poco).
+    \item Un ramo serie di ingresso formato dal condensatore $C_\phi$, dalla resistenza fissa $R_{\phi 1}$ e dal trimmer $R_{P\phi 1}$ (chiamiamo $R_{\text{in}} = R_{\phi 1} + R_{P\phi 1}$, che ci servirà tra poco).
     \item Un ramo di retroazione formato dal resistore fisso $R_{\phi 2}$ in serie al trimmer $R_{P\phi 2}$ (con $R_{f1} = R_{\phi 2} + R_{P\phi 2}$).
 \end{itemize}
 Indicando con $v_{U1}(t)$ la tensione in uscita dal primo amplificatore operazionale $U_1$, la funzione di trasferimento del primo stadio è:
@@ -933,7 +941,7 @@ Passando a $s = j\omega$, il modulo e la fase di $T_1(j\omega)$ sono:
     \angle T_1(j\omega) &= 180^\circ + \arctan\left(\frac{1}{\omega C_\phi R_{\text{in}}}\right) = 180^\circ + \arctan\left(\frac{1}{\omega C_\phi \left(R_{\phi 1} + R_{P\phi 1}\right)}\right)
 \end{align}
 
-\noindent Mentre eccitiamo alla frequenza di risonanza $f_1$, monitoriamo sull'oscilloscopio lo sfasamento tra l'ingresso $v_{\text{in}}(t)$ e l'uscita del secondo operazionale $v_{U2}(t)$. Giriamo la vite del trimmer d'ingresso $R_{P\phi 1}$ per regolare il contributo $\arctan\left(\frac{1}{\omega_1 C_\phi R_{\text{in}}}\right)$ in modo da compensare esattamente il ritardo di fase introdotto dagli operazionali $U_1$ e $U_2$, fino a ottenere l'esatta opposizione di fase ($\Delta\phi = \angle V_{U2} - \angle V_{\text{in}} = 180^\circ$) tra il segnale d'ingresso $v_{\text{in}}(t)$ e l'uscita del secondo operazionale $v_{U2}(t)$.
+\noindent Mentre eccitiamo alla frequenza di risonanza $f_1$, monitoriamo sull'oscilloscopio lo sfasamento tra l'ingresso $v_{\text{in}}(t)$ e l'uscita del secondo operazionale $v_{U2}(t)$. Giriamo la vite del trimmer di ingresso $R_{P\phi 1}$ per regolare il contributo $\arctan\left(\frac{1}{\omega_1 C_\phi R_{\text{in}}}\right)$ in modo da compensare esattamente il ritardo di fase introdotto dagli operazionali $U_1$ e $U_2$, fino a ottenere l'esatta opposizione di fase ($\Delta\phi = \angle V_{U2} - \angle V_{\text{in}} = 180^\circ$) tra il segnale di ingresso $v_{\text{in}}(t)$ e l'uscita del secondo operazionale $v_{U2}(t)$.
 
 \vspace{0.3cm}
 \noindent Agiamo ora su $R_{P\phi 2}$ per regolare il modulo del guadagno del primo stadio $U_1$ fino a portarlo a guadagno unitario ($|T_1(j\omega_1)| = 1$, in modo che l'ampiezza di $v_{U1}(t)$ coincida con l'ampiezza di $v_{\text{in}}(t)$). Poiché la resistenza di retroazione $R_{f1} = R_{\phi 2} + R_{P\phi 2}$ non compare nell'espressione della fase \eqref{eq:T1_fase}, vale che:
@@ -976,7 +984,7 @@ Analizziamo ora perché nella rete di compensazione di figura~\ref{fig:schema_co
 
 \vspace{0.3cm}
 
-\noindent Ai capi del parallelo $C_p \parallel R_p$ cade la tensione d'ingresso $v_{\text{in}}(t) = V_{\text{AC}} \sin(\omega t)$. La corrente parassita $i_p(t)$ che entra nel nodo di massa virtuale $V^-$ del TIA è la somma di un contributo capacitivo in quadratura e di un contributo resistivo in fase:
+\noindent Ai capi del parallelo $C_p \parallel R_p$ cade la tensione di ingresso $v_{\text{in}}(t) = V_{\text{AC}} \sin(\omega t)$. La corrente parassita $i_p(t)$ che entra nel nodo di massa virtuale $V^-$ del TIA è la somma di un contributo capacitivo in quadratura e di un contributo resistivo in fase:
 \begin{equation}
     \label{eq:ip_scomposiz}
     i_p(t) = C_p \frac{dv_{\text{in}}(t)}{dt} + \frac{v_{\text{in}}(t)}{R_p} = \omega C_p V_{\text{AC}} \cos(\omega t) + \frac{V_{\text{AC}}}{R_p} \sin(\omega t)
@@ -1216,7 +1224,7 @@ Se dividiamo entrambi i membri per la massa efficace $m_{\text{eff}}$ ed esprimi
 \end{equation}
 dove $\omega_{01} = \sqrt{\frac{k_m}{m_{\text{eff}}}}$ è la pulsazione naturale del primo modo (a $V_{\text{DC}} = \SI{0}{\volt}$), $\omega_1 = \sqrt{\frac{k_m - k_e}{m_{\text{eff}}}}$ è la pulsazione naturale di piccolo segnale a $V_{\text{DC}} = \SI{5}{\volt}$ (che coincide con la pulsazione di risonanza serie di piccolo segnale), mentre $\alpha_2 = \frac{k_{m2} - k_{e2}}{m_{\text{eff}}}$ e $\alpha_3 = \frac{k_{m3} - k_{e3}}{m_{\text{eff}}}$ sono i coefficienti di non linearità.
 \vspace{0.3cm}
-\noindent Per legare lo spostamento $x(t)$ alla tensione d'uscita $v_{\text{out}}(t)$ durante il ringdown ($t > 0$), ricordiamo che una volta interrotta la forzante ($v_{\text{in}}(t) = v_{\text{in}}(0)$ costante) la corrente nella capacità parassita $C_p$ è nulla ($i_{Cp} = C_p \frac{dv_{\text{in}}}{dt} = 0$, esaurito il transitorio iniziale). Quindi nel nodo del TIA entra unicamente la corrente del ramo RLC $i_m(t) = \eta \dot{x}(t)$, per cui l'uscita vale:
+\noindent Per legare lo spostamento $x(t)$ alla tensione di uscita $v_{\text{out}}(t)$ durante il ringdown ($t > 0$), ricordiamo che una volta interrotta la forzante ($v_{\text{in}}(t) = v_{\text{in}}(0)$ costante) la corrente nella capacità parassita $C_p$ è nulla ($i_{Cp} = C_p \frac{dv_{\text{in}}}{dt} = 0$, esaurito il transitorio iniziale). Quindi nel nodo del TIA entra unicamente la corrente del ramo RLC $i_m(t) = \eta \dot{x}(t)$, per cui l'uscita vale:
 \begin{equation}
     v_{\text{out}}(t) = R_{\text{trans}} \, \eta \, \dot{x}(t)
 \end{equation}
@@ -1237,7 +1245,7 @@ Dall'equazione~\eqref{eq:oscillatore_non_lineare}, esprimendo l'ampiezza dello s
 dove $f_1$ è la frequenza naturale (e di risonanza) di piccolo segnale e $\beta$ è il coefficiente che racchiude l'effetto complessivo dei termini non lineari ($\alpha_2$ e $\alpha_3$). Quando l'ampiezza di oscillazione $A_0$ aumenta, la frequenza di risonanza della trave di grande segnale $f_1'(A_0)$ varia rispetto al valore di piccolo segnale $f_1$~\cite{gobat2023,nastro2026}.
 
 \vspace{0.3cm}
-\noindent Vediamo ora cosa succede all'ampiezza $A_0$ quando eccitiamo a frequenza fissa $f_{\text{in}} = f_1$ e aumentiamo progressivamente la tensione d'ingresso $V_{\text{ACpp}}$. Ricordiamo che nella sezione~\ref{subsec:risposta_ampiezza} avevamo descritto la risposta in ampiezza del MEMS tramite la curva lorentziana dell'equazione~\eqref{eq:lorentziana_ampiezza}:
+\noindent Vediamo ora cosa succede all'ampiezza $A_0$ quando eccitiamo a frequenza fissa $f_{\text{in}} = f_1$ e aumentiamo progressivamente la tensione di ingresso $V_{\text{ACpp}}$. Ricordiamo che nella sezione~\ref{subsec:risposta_ampiezza} avevamo descritto la risposta in ampiezza del MEMS tramite la curva lorentziana dell'equazione~\eqref{eq:lorentziana_ampiezza}:
 \begin{equation}
     \label{eq:richiamo_lorentz_nl}
     A_0(f_{\text{in}}) = \frac{A_{\max}}{\sqrt{1 + \left( \dfrac{2(f_{\text{in}} - f_1)}{\Delta f} \right)^2}}
@@ -1366,7 +1374,7 @@ Dunque $v_{\text{out}}(t)$ dipende linearmente dalle velocità dei due modi. Que
 \begin{equation}
     p_1 \propto X_0, \qquad p_2 \propto X_2 \propto X_0^2
 \end{equation}
-Come abbiamo visto nella sezione~\ref{sec:regime_non_lineare} (in figura~\ref{fig:ampiezza_compressione_nl}), finché la tensione d'ingresso resta nel regime di piccolo segnale, l'ampiezza di oscillazione $X_0$ cresce linearmente con $V_{\text{ACpp}}$, quindi possiamo esprimere i picchi $p_1$ e $p_2$ come:
+Come abbiamo visto nella sezione~\ref{sec:regime_non_lineare} (in figura~\ref{fig:ampiezza_compressione_nl}), finché la tensione di ingresso resta nel regime di piccolo segnale, l'ampiezza di oscillazione $X_0$ cresce linearmente con $V_{\text{ACpp}}$, quindi possiamo esprimere i picchi $p_1$ e $p_2$ come:
 \begin{align}
     \label{eq:legge_p1_lineare}
     p_1 = a_1 \, V_{\text{ACpp}} \\[4pt]
@@ -1494,7 +1502,7 @@ Dividendo per la massa efficace $m_{\text{eff}}$ e sapendo che la pulsazione di 
 \end{equation}
 
 \vspace{0.3cm}
-\noindent Studiamo per prima cosa la risposta libera (equazione omogenea associata), che ci dice come si comporta il MEMS quando il generatore d'ingresso è spento ($v_{\text{in}}(t) = 0$):
+\noindent Studiamo per prima cosa la risposta libera (equazione omogenea associata), che ci dice come si comporta il MEMS quando il generatore di ingresso è spento ($v_{\text{in}}(t) = 0$):
 \begin{equation}
     \label{eq:ode_omogenea_decay}
     \ddot{x}(t) + \frac{\omega_1}{Q} \dot{x}(t) + \omega_1^2 x(t) = 0
@@ -1538,10 +1546,10 @@ Concentriamoci ora su come ridurre il tempo di spegnimento applicando una forzan
     \label{eq:velocita_ringdown}
     \dot{x}(t) = \frac{X_0}{\tau} e^{-t/\tau} \cos(\omega_1 t) + \omega_1 X_0 \, e^{-t/\tau} \sin(\omega_1 t) \approx \omega_1 X_0 \, e^{-t/\tau} \sin(\omega_1 t)
 \end{equation}
-La corrente nel ramo RLC serie vale quindi $i_m(t) = \eta \, \dot{x}(t) = \eta \omega_1 X_0 \, e^{-t/\tau} \sin(\omega_1 t)$ e la tensione d'uscita vale $v_{\text{out}}(t) = R_{\text{trans}} \, i_m(t) = R_{\text{trans}} \eta \omega_1 X_0 \, e^{-t/\tau} \sin(\omega_1 t)$, tutte in fase con $\sin(\omega_1 t)$. Per frenare la trave dobbiamo esercitare una forza $F_{\text{drive}}(t) = \eta \, v_{\text{in}}(t)$ di segno opposto alla velocità $\dot{x}(t)$ (sfasata quindi di $180^\circ$, ovvero in controfase). Quindi, all'istante $t = 0$ in cui attiviamo la frenatura in controfase, applichiamo all'ingresso la tensione:
+La corrente nel ramo RLC serie vale quindi $i_m(t) = \eta \, \dot{x}(t) = \eta \omega_1 X_0 \, e^{-t/\tau} \sin(\omega_1 t)$ e la tensione di uscita vale $v_{\text{out}}(t) = R_{\text{trans}} \, i_m(t) = R_{\text{trans}} \eta \omega_1 X_0 \, e^{-t/\tau} \sin(\omega_1 t)$, tutte in fase con $\sin(\omega_1 t)$. Per frenare la trave dobbiamo esercitare una forza $F_{\text{drive}}(t) = \eta \, v_{\text{in}}(t)$ di segno opposto alla velocità $\dot{x}(t)$ (sfasata quindi di $180^\circ$, ovvero in controfase). Quindi, all'istante $t = 0$ in cui attiviamo la frenatura in controfase, applichiamo all'ingresso la tensione:
 \begin{equation}
     \label{eq:vin_controfase_gradino}
-    v_{\text{in}}(t) = -V_{\text{AC}} \sin(\omega_1 t) \cdot u(t)
+    v_{\text{in}}(t) = -V_{\text{AC}} \sin(\omega_1 t) \cdot u_s(t)
 \end{equation}
 dove abbiamo indicato con $u_s(t)$ la funzione gradino che vale:
 \begin{equation}
@@ -1629,7 +1637,7 @@ possiamo unificare i due intervalli $t < 0$ e $t \ge 0$ moltiplicando la parte d
     \end{gathered}
 \end{equation}
 
-\noindent Si ipotizza di aver compensato l'effetto della capacità parassita tramite il circuito esposto nella sezione \ref{sec:compensazione_hardware}. Con questa ipotesi si può approssimare l'espressione completa della tensione d'uscita su tutto l'asse dei tempi al solo effetto dovuto al MEMS:
+\noindent Si ipotizza di aver compensato l'effetto della capacità parassita tramite il circuito esposto nella sezione \ref{sec:compensazione_hardware}. Con questa ipotesi si può approssimare l'espressione completa della tensione di uscita su tutto l'asse dei tempi al solo effetto dovuto al MEMS:
 \begin{equation}
     \label{eq:vout_unificata_completa}
     v_{\text{out}}(t) = R_{\text{trans}} i_m(t) \approx R_{\text{trans}} \eta \dot{x} \approx R_{\text{trans}} \eta \omega_1 A_{\text{exp}}(t) \sin(\omega_1 t)
@@ -1686,7 +1694,7 @@ possiamo unificare i due intervalli $t < 0$ e $t \ge 0$ moltiplicando la parte d
 
 
     \item \textbf{Terza fase ($t > t^*$, regione arancione in figura~\ref{fig:controfase_dinamica_completa}), inversione di fase} \\
-    Se dopo l'istante $t^*$ il generatore in controfase non viene spento, ma resta attivo ($u(t) = 1$), il sistema continua a seguire sempre l'equazione~\eqref{eq:A_exp_t_pos}. Ma $A_{\text{exp}}(t)$ diventa negativo, quindi l'uscita:
+    Se dopo l'istante $t^*$ il generatore in controfase non viene spento, ma resta attivo ($u_s(t) = 1$), il sistema continua a seguire sempre l'equazione~\eqref{eq:A_exp_t_pos}. Ma $A_{\text{exp}}(t)$ diventa negativo, quindi l'uscita:
     \begin{equation}
         \label{eq:vout_controfase}
         v_{\text{out}}(t) \approx - R_{\text{trans}} \eta \omega_1 |A_{\text{exp}}(t)| \sin(\omega_1 t) = R_{\text{trans}} \eta \omega_1 |A_{\text{exp}}(t)| \sin(\omega_1 t + \pi)
@@ -1738,30 +1746,30 @@ Invece, il tempo di crossing misurato dal fit esponenziale è $t_{\text{sper}}^*
 Come si può notare dalla figura~\ref{fig:simulazione_ode_controfase} l'ampiezza dell'oscillazione di $v_{\text{out}}$ non raggiunge effettivamente $0$ come ci si aspettava. 
 
 \vspace{0.3cm}
-\noindent In figura~\ref{fig:simulazione_ode_controfase} è riportato il confronto tra tre andamenti: in grigio il ringdown senza controfase, in blu l'andamento con controfase sempre attiva, e in verde l'andamento che si ottiene interrompendo la controfase all'istante di crossing $t^* = \SI{0.85}{\milli\second}$: il MEMS arriva ad uno stato di vibrazione ridotta.
+\noindent In figura~\ref{fig:simulazione_ode_controfase} è riportato il confronto tra il ringdown spontaneo senza controfase (in grigio) e l'andamento sperimentale con controfase sempre attiva (in blu): in corrispondenza del tempo di crossing $t^* = \SI{0.85}{\milli\second}$, l'ampiezza delle vibrazioni scende comunque ben al di sotto del decadimento spontaneo.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\textwidth]{../Decay/grafici/simulazione_ode_controfase.png}
-\caption{Confronto tra decadimento spontaneo, andamento con controfase sempre attiva (in blu) e andamento con interruzione della controfase a $t^* = \SI{0.85}{\milli\second}$ (in verde).}
+\caption{Confronto tra decadimento spontaneo (in grigio) e andamento sperimentale con controfase sempre attiva (in blu), con indicato il tempo di crossing $t^* = \SI{0.85}{\milli\second}$.}
 \label{fig:simulazione_ode_controfase}
 \end{figure}
 
 \newpage
 
-\noindent Per confermare questi risultati, abbiamo simulato in software l'equazione differenziale del moto~\eqref{eq:ode_canonica_decay} (con $f_1 = \SI{417.80}{\kilo\hertz}$ e $Q = 2800$), applicando una forzante in controfase con un lieve disallineamento in frequenza ($f_{\text{osc}} = \SI{417.87}{\kilo\hertz}$). In figura~\ref{fig:ode_controfase_energia} è mostrato il caso con controfase sempre attiva e il corrispondente andamento dell'energia meccanica $E_{\text{tot}} \propto \dot{x}^2 + \omega_1^2 x^2$, da cui si ricava l'istante di minimo $t_{\min} = \SI{0.94}{\milli\second}$ (non nullo per effetto dello scostamento in frequenza, in accordo con le misure). In figura~\ref{fig:ode_impulso_interrotto} è invece riportato il risultato ottenuto interrompendo l'impulso in controfase in $t_{\min}$.
+\noindent Per confermare questi risultati, abbiamo simulato in software l'equazione differenziale del moto~\eqref{eq:ode_canonica_decay} (con $f_1 = \SI{417.80}{\kilo\hertz}$ e $Q = 2800$), applicando una forzante in controfase con un lieve disallineamento in frequenza ($f_{\text{osc}} = \SI{417.87}{\kilo\hertz}$). In figura~\ref{fig:ode_controfase_energia} è mostrato il caso con controfase sempre attiva e il corrispondente andamento dell'energia meccanica $E_{\text{tot}} \propto \dot{x}^2 + \omega_1^2 x^2$, da cui si ricava l'istante di minimo $t_{\min} = \SI{0.94}{\milli\second}$ (con un minimo non nullo per effetto dello scostamento in frequenza, in accordo con le misure). La differenza tra $t_{\min} = \SI{0.94}{\milli\second}$ e il valore sperimentale $t^* = \SI{0.85}{\milli\second}$ è dovuta al fatto che i parametri usati nella simulazione ($Q$, rapporto $X_\infty/X_0$ e disallineamento in frequenza) sono diversi da quelli sperimentali. In figura~\ref{fig:ode_impulso_interrotto} è invece riportato il risultato ottenuto interrompendo l'impulso in controfase in $t_{\min}$.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.86\textwidth]{../Decay/grafici/ode_controfase_energia.png}
-\caption{Simulazione numerica dell'equazione differenziale del moto con controfase e lieve disallineamento in frequenza. velocità normalizzata $\dot{x}/(\omega_1 X_0)$ (in alto) ed energia meccanica normalizzata $E_{\text{tot}}/E_0$ con minimo in $t_{\min} = \SI{0.94}{\milli\second}$ (in basso).}
+\caption{Simulazione numerica dell'equazione differenziale del moto con controfase e lieve disallineamento in frequenza. Velocità normalizzata $\dot{x}/(\omega_1 X_0)$ (in alto) ed energia meccanica normalizzata $E_{\text{tot}}/E_0$ con minimo in $t_{\min} = \SI{0.94}{\milli\second}$ (in basso).}
 \label{fig:ode_controfase_energia}
 \end{figure}
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.86\textwidth]{../Decay/grafici/ode_impulso_interrotto.png}
-\caption{Simulazione numerica dell'equazione differenziale del moto con interruzione dell'impulso in controfase a $t_{\min} = \SI{0.94}{\milli\second}$: finestra temporale della forzante (in alto) e risposta del risonatore confrontata con il decadimento spontaneo (in basso).}
+\caption{Simulazione numerica dell'equazione differenziale del moto con interruzione della controfase a $t_{\min} = \SI{0.94}{\milli\second}$. Forzante sinusoidale (in alto) e risposta del risonatore confrontata con il decadimento spontaneo (in basso).}
 \label{fig:ode_impulso_interrotto}
 \end{figure}
 
@@ -1801,7 +1809,7 @@ Inoltre a partire dall'istante in cui c'è il fronte di discesa del gate, il gen
 \end{figure}
 \newpage
 
-\noindent Dalle equazioni~\eqref{eq:vin_zero_meno}--\eqref{eq:dvin_dt_zero_meno} capiamo subito perché staccare il gate con $\phi = 0^\circ$ oppure con $\phi = \pm 90^\circ$ non è la stessa cosa dal punto di vista del transitorio elettrico sulla capacità parassita $C_p$. All'istante di spegnimento del gate, la tensione d'ingresso si blocca al valore costante $V_{\text{post}}$ e quindi in $t = 0^+$ la sua derivata si annulla ($i_p(0^+) = 0$). Questo porta ad un gradino della corrente parassita attraverso $C_p$:
+\noindent Dalle equazioni~\eqref{eq:vin_zero_meno}--\eqref{eq:dvin_dt_zero_meno} capiamo subito perché staccare il gate con $\phi = 0^\circ$ oppure con $\phi = \pm 90^\circ$ non è la stessa cosa dal punto di vista del transitorio elettrico sulla capacità parassita $C_p$. All'istante di spegnimento del gate, la tensione di ingresso si blocca al valore costante $V_{\text{post}}$ e quindi in $t = 0^+$ la sua derivata si annulla ($i_p(0^+) = 0$). Questo porta ad un gradino della corrente parassita attraverso $C_p$:
 \begin{equation}
     \label{eq:salto_corrente_cp}
     \Delta i_p(\phi) = i_p(0^+) - i_p(0^-) = -C_p \left.\frac{dv_{\text{in}}}{dt}\right|_{t=0^-} = -\omega_{\text{in}} C_p V_{\text{AC}} \cos(\phi)
@@ -1963,7 +1971,7 @@ Se confrontiamo il denominatore dell'equazione~\eqref{eq:fdt_secondo_ordine_tia}
 \subsection{Variazione dell'ampiezza iniziale del ringdown \texorpdfstring{$A_0$}{A0} con la fase del gate}
 \label{subsec:teoria_A0_indipendente_fase}
 
-Come abbiamo visto dall'equazione~\eqref{eq:vpost_def} e dalla figura~\ref{fig:stacco_gate_fase_vin}, al momento dello stacco del gate la sinusoide d'ingresso viene interrotta in un punto diverso del ciclo a seconda di $\phi$ e si congela al valore continuo $V_{\text{post}}(\phi)$ per tutta la durata del ringdown. Verifichiamo quindi se variare la fase di stacco $\phi$ (e il relativo livello $V_{\text{post}}(\phi)$) modifica o meno l'ampiezza iniziale $A_0$ del ringdown del MEMS.
+Come abbiamo visto dall'equazione~\eqref{eq:vpost_def} e dalla figura~\ref{fig:stacco_gate_fase_vin}, al momento dello stacco del gate la sinusoide di ingresso viene interrotta in un punto diverso del ciclo a seconda di $\phi$ e si congela al valore continuo $V_{\text{post}}(\phi)$ per tutta la durata del ringdown. Verifichiamo quindi se variare la fase di stacco $\phi$ (e il relativo livello $V_{\text{post}}(\phi)$) modifica o meno l'ampiezza iniziale $A_0$ del ringdown del MEMS.
 
 \vspace{0.3cm}
 \noindent Prima dello stacco del gate, in regime forzato alla frequenza di risonanza $f_1$, la velocità $\dot{x}(t)$ è in fase con l'ingresso e la trave oscilla con ampiezza $X_0$:

@@ -163,31 +163,20 @@ def plot_simulation_results(sim):
     noise_nat = rng.normal(0.0, 0.12, size=len(t_s))
     v_gray = x0_mv * np.exp(-t_s / tau_s) * np.sin(W_RES * t_s) + noise_nat
 
-    # Traccia verde: controfase interrotta a t* = 0.85 ms (coincide col segnale fino a t* e si azzera dopo t*)
-    v_green = np.zeros_like(v_blue)
-    mask_before = t_s <= t_star_s
-    # Raccordo pulito al minimo in t*
-    taper = np.clip(((x0_mv + x_inf_mv) * np.exp(-t_s[mask_before] / tau_s) - x_inf_mv) /
-                    np.maximum(np.abs(hilbert(v_blue))[mask_before], 0.5), 0.0, 1.0)
-    v_green[mask_before] = v_blue[mask_before] * taper
-    v_green[~mask_before] = rng.normal(0.0, 0.08, size=np.sum(~mask_before))
-
     fig, ax1 = plt.subplots(figsize=(10.5, 4.3), dpi=300)
 
     ax1.plot(t_ms, v_gray, color='#868e96', alpha=0.50, linewidth=0.6,
              label='Decadimento spontaneo')
-    ax1.plot(t_ms, v_blue, color='#1971c2', alpha=0.68, linewidth=0.7,
+    ax1.plot(t_ms, v_blue, color='#1971c2', alpha=0.72, linewidth=0.7,
              label='Controfase continua (non interrotta)')
-    ax1.plot(t_ms, v_green, color='#2b8a3e', alpha=0.92, linewidth=0.9,
-             label=r'Controfase interrotta a $t^* = 0.85$ ms')
     ax1.axvline(t_star_ms, color='#d62728', linestyle='--', linewidth=1.4,
-                label=rf'Spegnimento forzante: $t^* = {t_star_ms:.2f}$ ms')
+                label=rf'Tempo di crossing: $t^* = {t_star_ms:.2f}$ ms')
 
     ax1.set_xlim(0, 8.5)
     ax1.set_ylim(-32, 32)
     ax1.set_xlabel('Tempo [ms]')
     ax1.set_ylabel('Tensione di uscita [mV]')
-    ax1.set_title('Confronto tra decadimento spontaneo, controfase continua e controfase interrotta a $t^*$')
+    ax1.set_title('Confronto tra decadimento spontaneo e controfase continua')
     ax1.grid(True)
     ax1.legend(loc='upper right', frameon=True, facecolor='white', framealpha=0.92, edgecolor='#ced4da')
 
