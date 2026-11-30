@@ -2032,6 +2032,38 @@ eliminiamo la salita dovuta alla deriva e otteniamo il grafico di figura~\ref{fi
 \end{figure}
 
 \newpage
+\section{Conclusioni}
+
+\noindent In questo lavoro abbiamo analizzato il modello matematico della struttura elettromeccanica MEMS presentata nel lavoro di Gobat et al.\cite{gobat2023}. 
+\noindent Abbiamo in seguito sfruttato il circuito di condizionamento precedentemente utilizzato nel lavoro di Nastro et al.\cite{nastro2026} per andare a caratterizzare alcune caratteristiche del MEMS per poi confrontare i risultati sperimentali con quelli teorici:
+\begin{itemize}
+    \item Abbiamo analizzato la risposta libera del MEMS a seguito di un eccitazione sinusoidale per andare a ricavare frequenza di risonanza, la costante di tempo associata allo smorzamento dell'oscillazione ed infine il fattore di qualita che combacia con il valore teorico predetto a meno del 9\%;
+    \item Abbiamo caratterizzato la risposta in frequenza del MEMS per andare a ricavare i valori del circuito elettromecanico equivalente, i quali risultano compatibili con i valori terorici predetti a meno di un errore del 15\%;
+    \item Abbiamo analizzato in regime di grande segnale l'influenza delle non linearità sul modello precedentemente analizzato. In particolare siamo andati a caratterizzare come, aumentando l'ampiezza del segnale di eccitazione, si va ad eccitare anche il modo di vibrazione a frequenza doppia e si va a modificare linearità dell'ampiezza delle vibrazioni rispetto all'ampiezza di eccitazione. Abbiamo anche analizzato come l'evoluzione della frequenza di oscillazione libera al variare dell'ampiezza iniziale dell'oscillazione;
+    \item Abbiamo analizzato come la tensione di polarizzazione $V_{\text{DC}}$ va ad influire sul coefficiente elastico del sistema e di come questo vada a modificare la frequenza di risonanza;
+    \item Abbiamo analizzato l'oscillazione libera del sistema per poi proporre una metodologia di alimentazione, proposta anche in altri lavori\cite{wu2021}\cite{zhang2025}, per andare a ridurre sensibilmente il tempo necessario per ridurre le vibrazione della trave.
+\end{itemize}
+
+\vspace{0.3cm}
+
+\noindent In questo lavoro abbiamo anche caratterizzato sperimentalmente il valore degli elementi parassiti $C_p$ e $R_p$ presenti nel MEMS. Abbiamo poi sviluppato un circuito di compensazione degli effetti introdotti dagli elementi parassiti funzionante nell'intorno della frequenza associata al primo modo di vibrazione in modo da analizzare sulla tensione $v_{\text{out}}$ il solo effetto portato dalla struttura elettromeccanica.
+
+\vspace{0.2cm}
+
+\noindent In questo lavoro abbiamo infine analizzato come la fase dell'impulso di eccitazione incide sull'ampiezza iniziale delle vibrazioni. Abbiamo anche dimostrato come le oscillazioni parassite presenti nelle tracce di $v_{\text{out}}$ nella transizione da eccitazione a diseccitazione siano spiegabili dagli elementi elettrici parassiti presenti nel circuito di condizionamento.
+
+\vspace{0.2cm}
+
+\noindent Andiamo dunque a concludere che i risultati sperimentali ottenuti dalla caratterizzazione siano compatibili con i valori predetti dalla teoria. \\
+Il circuito di compensazione degli elementi parassiti progettato riduce di circa $\SI{20}{\decibel}$ l'effetto su $v_{\text{out}}$ di $C_p$ e $R_p$ nella banda di funzionamento.\\
+Il metodo alimentazione in controfase proposto può portare a ridurre sensibilmente il tempo necessario alla trave per ridurre le proprie vibrazioni; il tempo di riduzione ottenuto da questa metodologia dipende dall'ampiezza dell'impulso in controfase e l'impulso deve essere interrotto nel tempo di minimo dell'energia associata alla vibrazione per ottenere un effetto ottimale.\\
+La fase ottimale di interruzione dell'impulso di eccitazione risulata $90^\circ$ per ridurre al minimo l'ampiezza dell'oscillazione libera. \\
+Le oscillazioni a frequenze elevate nei primi microsecondi dopo l'interruzione dell'impulso di eccitazione sono riconducibili a elementi parassiti presenti nel circuito di condizionamento. Questo vuol dire che queste oscillazioni non si traducono in vibrazioni meccaniche della struttura.
+
+
+\noindent 
+
+\newpage
 \printbibliography
 
 \end{document}

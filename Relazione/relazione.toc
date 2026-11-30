@@ -28,3 +28,4 @@
 \contentsline {section}{\numberline {11}Fase di spegnimento del gate, transitorio elettrico parassita e impatto sull'ampiezza iniziale del ringdown}{52}{section.11}%
 \contentsline {subsection}{\numberline {11.1}Analisi dell'oscillazione parassita allo spegnimento del gate}{54}{subsection.11.1}%
 \contentsline {subsection}{\numberline {11.2}Variazione dell'ampiezza iniziale del ringdown $A_0$ con la fase del gate}{59}{subsection.11.2}%
+\contentsline {section}{\numberline {12}Conclusioni}{62}{section.12}%
