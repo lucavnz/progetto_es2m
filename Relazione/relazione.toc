@@ -5,7 +5,7 @@
 \contentsline {subsection}{\numberline {2.1}Attuazione elettrostatica}{8}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Modello elettrico equivalente RLC}{10}{subsection.2.2}%
 \contentsline {subsubsection}{\numberline {2.2.1}Capacità parassita}{12}{subsubsection.2.2.1}%
-\contentsline {section}{\numberline {3}Circuito di condizionamento}{12}{section.3}%
+\contentsline {section}{\numberline {3}Circuito di condizionamento}{13}{section.3}%
 \contentsline {section}{\numberline {4}Caratterizzazione sperimentale della risposta libera (ringdown)}{14}{section.4}%
 \contentsline {subsection}{\numberline {4.1}Risposta in ampiezza del risonatore ($A_0$ vs $f_{\text {in}}$)}{15}{subsection.4.1}%
 \contentsline {subsection}{\numberline {4.2}Frequenza di oscillazione libera durante il ringdown ($f_d$ vs $f_{\text {in}}$)}{17}{subsection.4.2}%

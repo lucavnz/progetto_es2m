@@ -69,10 +69,10 @@ mincrossrefs=1
 \section{Introduzione}
 \label{sec:introduzione}
 
-In questa relazione abbiamo fatto l'analisi e la caratterizzazione sperimentale di un risonatore MEMS formato da due travi parallele a doppio incastro con una lieve curvatura ad arco, sospese sopra il substrato di silicio e collegate al centro da un elemento rigido verticale, con degli elettrodi fissi posti molto vicini ai suoi lati. Mantenendo la trave a una tensione continua $V_{\text{DC}}$ e applicando una tensione sinusoidale d'ingresso $v_{\text{in}}(t)$ su un primo elettrodo, nasce una forza elettrostatica che spinge la trave e la mette in oscillazione. Mentre la trave oscilla, varia nel tempo la sua distanza rispetto a un secondo elettrodo posto sul lato opposto, e questa variazione di capacità genera una corrente proporzionale alla velocità della trave, che viene poi trasformata in una tensione $v_{\text{out}}(t)$ da un circuito di condizionamento.
+In questa relazione abbiamo fatto l'analisi e la caratterizzazione sperimentale di un risonatore MEMS formato da due travi parallele a doppio incastro con una lieve curvatura ad arco, sospese sopra il substrato di silicio e collegate al centro da un elemento rigido verticale, con degli elettrodi fissi posti molto vicini ai suoi lati. Mantenendo la trave a una tensione continua $V_{\text{DC}}$ e applicando una tensione sinusoidale d'ingresso $v_{\text{in}}(t)$ su un primo elettrodo, nasce una forza elettrostatica che attrae la trave e la mette in oscillazione. Mentre la trave oscilla, varia nel tempo la sua distanza rispetto a un secondo elettrodo posto sul lato opposto, e questa variazione di capacità genera una corrente proporzionale alla velocità della trave, che viene poi trasformata in una tensione $v_{\text{out}}(t)$ da un circuito di condizionamento.
 
 \vspace{0.3cm}
-\noindent La trave ha delle proprie frequenze naturali a cui entra in risonanza. Quando applichiamo in ingresso una sinusoide di piccola ampiezza con frequenza vicina alla sua frequenza di risonanza fondamentale ($f_1 \approx \SI{418}{\kilo\hertz}$), il legame tra la tensione d'ingresso e la corrente generata dal movimento della trave è identico a quello di un circuito elettrico serie $R_m$-$L_m$-$C_m$. Però oltre alla corrente dovuta al moto meccanico passa anche una corrente parassita attraverso l'accoppiamento capacitivo diretto tra l'elettrodo di ingresso e quello di uscita, modellato dalla capacità parassita $C_p$, in parallelo al ramo $R_m$-$L_m$-$C_m$.
+\noindent La trave ha dei modi di vibrazioni naturali. Quando applichiamo in ingresso una sinusoide di piccola ampiezza con frequenza vicina alla sua frequenza di risonanza fondamentale ($f_1 \approx \SI{418}{\kilo\hertz}$), il legame tra la tensione d'ingresso e la corrente generata dal movimento della trave è identico a quello di un circuito elettrico serie $R_m$-$L_m$-$C_m$. Però oltre alla corrente dovuta al moto meccanico passa anche una corrente parassita attraverso l'accoppiamento capacitivo diretto tra l'elettrodo di ingresso e quello di uscita, modellato dalla capacità parassita $C_p$, in parallelo al ramo $R_m$-$L_m$-$C_m$.
 
 \vspace{0.3cm}
 \noindent Nella prima parte della relazione abbiamo caratterizzato il dispositivo mantenendo piccola l'ampiezza del segnale d'ingresso (regime lineare): abbiamo messo in oscillazione la trave e poi spento la sinusoide d'ingresso, osservando sull'oscilloscopio come le vibrazioni si smorzano da sole (oscillazione libera, che chiamiamo ringdown). Dal segnale di uscita siamo risaliti alla frequenza di oscillazione e al tempo di smorzamento. Abbiamo poi caratterizzato la risposta in frequenza del risonatore: la sinusoide d'ingresso resta sempre accesa mentre ne variamo la frequenza. In questo caso la corrente che passa in $C_p$ è molto più grande di quella del ramo RLC e copre la risonanza del MEMS. Per isolare la risposta della sola trave e ricavare $R_m$, $L_m$ e $C_m$, abbiamo prima sottratto l'effetto di $C_p$ via software dai dati acquisiti e poi abbiamo costruito in laboratorio un circuito di compensazione hardware che inverte di $180^\circ$ il segnale d'ingresso e inietta all'entrata dell'amplificatore una corrente uguale e contraria a quella parassita.
@@ -81,7 +81,7 @@ In questa relazione abbiamo fatto l'analisi e la caratterizzazione sperimentale 
 \noindent Nella seconda parte abbiamo visto cosa succede quando alziamo l'ampiezza della sinusoide d'ingresso (regime non lineare): la frequenza di risonanza si sposta al crescere dell'ampiezza e, siccome per via della forma ad arco la trave possiede anche un secondo modo di vibrazione a frequenza circa doppia ($\approx 2 f_1$), parte dell'energia passa a questo secondo modo facendo comparire in uscita una componente a frequenza doppia (risonanza interna 1:2). Abbiamo poi variato la tensione continua $V_{\text{DC}}$ sulla trave, verificando come la forza elettrostatica riduca la rigidezza della struttura facendo scendere la frequenza di risonanza.
 
 \vspace{0.3cm}
-\noindent Abbiamo poi provato in laboratorio una tecnica per frenare la trave più in fretta durante il ringdown, applicando in ingresso una sinusoide sfasata di $180^\circ$ (in controfase) che spinge la trave in verso opposto al suo moto. Infine, abbiamo analizzato il disturbo elettrico oscillante che compare sull'uscita nell'istante in cui blocchiamo la sinusoide d'ingresso per avviare il ringdown.
+\noindent Abbiamo poi provato in laboratorio una tecnica per frenare la trave più velocemente durante il ringdown, applicando in ingresso una sinusoide sfasata di $180^\circ$ (in controfase) che spinge la trave in verso opposto al suo moto. Infine, abbiamo analizzato il disturbo elettrico oscillante che compare sull'uscita nell'istante in cui blocchiamo la sinusoide d'ingresso per avviare il ringdown.
 
 \newpage
 
@@ -194,7 +194,7 @@ Il dispositivo analizzato all'interno di questa relazione è un risonatore MEMS 
 \noindent La trave ha idealmente infiniti modi di vibrazione, ciascuno caratterizzato da una propria frequenza naturale e da una specifica forma d'onda nello spazio:
 \begin{itemize}
     \item Il primo modo flessionale lungo l'asse $x$ con una singola ``pancia'' centrale (figura~\ref{fig:modi_fem}a);
-    \item Il sesto modo della struttura (figura~\ref{fig:modi_fem}f), a frequenza circa doppia rispetto al primo. Essendo che il secondo modo flessionale lungo $x$ in cui le due travi oscillano insieme, nel seguito lo chiameremo semplicemente ``secondo modo'', come in~\cite{gobat2023,nastro2026};
+    \item Il sesto modo della struttura (figura~\ref{fig:modi_fem}f) ha frequenza circa doppia rispetto al primo. Essendo che il secondo modo flessionale lungo $x$ in cui le due travi oscillano insieme, nel seguito lo chiameremo semplicemente ``secondo modo'', come in~\cite{gobat2023,nastro2026};
     \item Altri modi in cui le due travi non oscillano insieme (figure~\ref{fig:modi_fem}b, d, e) oppure la struttura vibra fuori piano lungo $z$ (figura~\ref{fig:modi_fem}c).
 \end{itemize}
 
@@ -271,7 +271,7 @@ dove:
 \noindent Grazie alla relazione \eqref{eq:separazione_variabili}, possiamo conoscere:
 \begin{enumerate}
     \item Lo spostamento di ogni punto $w(y, t) = \phi(y) \, x(t)$ (es. al centro si sposta di $x(t)$, a un quarto di $\phi(L/4) x(t)$, agli incastri di $0$);
-    \item La velocità $v(y, t) = \frac{\partial w}{\partial t} = \phi(y) \, \dot{x}(t)$;
+    \item La velocità $u(y, t) = \frac{\partial w}{\partial t} = \phi(y) \, \dot{x}(t)$;
     \item L'accelerazione $a(y, t) = \frac{\partial^2 w}{\partial t^2} = \phi(y) \, \ddot{x}(t)$.
 \end{enumerate}
 
@@ -493,6 +493,8 @@ Oltre alla corrente motrice $i_m(t)$ legata alla vibrazione della trave, nel dis
 \caption{Circuito equivalente del MEMS: ramo serie $R_m$-$L_m$-$C_m$ in parallelo alla capacità parassita $C_p$.}
 \label{fig:mems_circuito}
 \end{figure}
+
+\newpage
 
 \section{Circuito di condizionamento}
 \label{sec:condizionamento}
@@ -1541,16 +1543,16 @@ La corrente nel ramo RLC serie vale quindi $i_m(t) = \eta \, \dot{x}(t) = \eta \
     \label{eq:vin_controfase_gradino}
     v_{\text{in}}(t) = -V_{\text{AC}} \sin(\omega_1 t) \cdot u(t)
 \end{equation}
-dove abbiamo indicato con $u(t)$ la funzione gradino che vale:
+dove abbiamo indicato con $u_s(t)$ la funzione gradino che vale:
 \begin{equation}
-    u(t) = \begin{cases} 0 & \text{per } t < 0 \quad \text{(generatore spento)} \\ 1 & \text{per } t \ge 0 \quad \text{(generatore in controfase attivo)} \end{cases}
+    u_s(t) = \begin{cases} 0 & \text{per } t < 0 \quad \text{(generatore spento)} \\ 1 & \text{per } t \ge 0 \quad \text{(generatore in controfase attivo)} \end{cases}
 \end{equation}
 
 \vspace{0.3cm}
 \noindent Sostituendo l'ingresso~\eqref{eq:vin_controfase_gradino} nell'equazione differenziale~\eqref{eq:ode_canonica_decay}, otteniamo l'equazione valida per tutto l'asse dei tempi ($t < 0$ e $t \ge 0$):
 \begin{equation}
     \label{eq:ode_completa_gradino}
-    \ddot{x}(t) + \frac{\omega_1}{Q} \dot{x}(t) + \omega_1^2 x(t) = -\frac{\eta V_{\text{AC}}}{m_{\text{eff}}} \sin(\omega_1 t) \cdot u(t)
+    \ddot{x}(t) + \frac{\omega_1}{Q} \dot{x}(t) + \omega_1^2 x(t) = -\frac{\eta V_{\text{AC}}}{m_{\text{eff}}} \sin(\omega_1 t) \cdot u_s(t)
 \end{equation}
 Risolviamo ora l'equazione~\eqref{eq:ode_completa_gradino} per $t \ge 0$, che è un'equazione differenziale non omogenea. La soluzione è data dalla somma dell'omogenea $x_{\text{om}}(t)$ (già trovata nell'equazione~\eqref{eq:sol_omogenea_generale}) e di una particolare $x_p(t)$~\cite{wu2021}:
 \begin{equation}
